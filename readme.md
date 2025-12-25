@@ -4,7 +4,7 @@ Watch Here:
 
 ### Part-1:
 
-https://youtu.be/3buHNryac2k
+https://youtu.be/uKG4Yxqlzmw
 
 ### Part-2:
 
@@ -14,7 +14,7 @@ https://youtu.be/3buHNryac2k
 
 ### قسمت اول:
 
-https://youtu.be/3buHNryac2k
+https://youtu.be/uKG4Yxqlzmw
 
 ### قسمت دوم:
 
